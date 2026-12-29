@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title description">
+  <title id="title">Example AI Chat terminal response</title>
+  <desc id="description">An illustrative terminal conversation with a local model, showing a user asking about dependency inversion and an AI response.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1f2937"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#020617" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="900" height="420" rx="22" fill="url(#background)"/>
+  <rect x="34" y="34" width="832" height="352" rx="14" fill="#0b1220" filter="url(#shadow)"/>
+  <path d="M48 34h804a14 14 0 0 1 14 14v42H34V48a14 14 0 0 1 14-14Z" fill="#253247"/>
+  <circle cx="61" cy="62" r="7" fill="#fb7185"/>
+  <circle cx="86" cy="62" r="7" fill="#fbbf24"/>
+  <circle cx="111" cy="62" r="7" fill="#34d399"/>
+  <text x="450" y="68" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" text-anchor="middle">AI Chat — terminal example</text>
+  <text x="64" y="126" fill="#93c5fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17">Models: local, chatgpt, claude, gemini | /use &lt;name&gt;, /clear, /exit</text>
+  <text x="64" y="178" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">[local] You: Explain dependency inversion simply.</text>
+  <text x="64" y="229" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">AI: High-level code depends on abstractions, not specific tools.</text>
+  <text x="100" y="260" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">That lets you switch providers without changing chat logic.</text>
+  <text x="64" y="330" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">[local] You: <tspan fill="#64748b">_</tspan></text>
+</svg>
